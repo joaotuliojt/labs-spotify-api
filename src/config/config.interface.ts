@@ -19,6 +19,9 @@ export interface JwtConfig {
   refreshSecret: string;
   refreshExpiresIn: string;
 }
+export interface CorsConfig {
+  allowedOrigins: string[];
+}
 
 export interface EnvironmentVariables {
   app: AppConfig;

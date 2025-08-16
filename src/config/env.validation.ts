@@ -26,4 +26,5 @@ export const envValidationSchema = Joi.object({
     'any.required': 'JWT_REFRESH_SECRET is required',
   }),
   JWT_REFRESH_EXPIRES_IN: Joi.string().default('30d'),
+  ALLOWED_ORIGINS: Joi.string().default('http://localhost:3000,http://localhost:3001'),
 });

@@ -2,6 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import {
   AppConfig,
+  CorsConfig,
   EnvironmentVariables,
   FrontendConfig,
   JwtConfig,
@@ -34,5 +35,11 @@ export class AppConfigService {
     return this._configService.get<JwtConfig>('jwt', {
       infer: true,
     })! as JwtConfig;
+  }
+
+  get cors(): CorsConfig {
+    return this._configService.get<CorsConfig>('cors', {
+      infer: true,
+    })! as CorsConfig;
   }
 }

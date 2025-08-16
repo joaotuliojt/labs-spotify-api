@@ -20,6 +20,12 @@ export default function environment(): EnvironmentVariables {
       refreshSecret: process.env.JWT_REFRESH_SECRET ?? '',
       refreshExpiresIn: process.env.JWT_REFRESH_EXPIRES_IN ?? '30d',
     },
+    cors: {
+      allowedOrigins: process.env.ALLOWED_ORIGINS?.split(',') ?? [
+        'http://localhost:3000',
+        'http://localhost:3001',
+      ],
+    },
   };
 
   return config;
